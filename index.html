@@ -18,7 +18,7 @@
 </header>
 
 <main id="main" hidden>
-  <section class="panel" id="tab-contact" role="tabpanel" aria-labelledby="tabbtn-contact" hidden>
+  <section class="panel" id="tab-contact" role="tabpanel" aria-labelledby="tabbtn-contact">
     <div class="profile">
       <div class="avatar" id="avatar" aria-hidden="true"></div>
       <h1 id="person-name"></h1>
@@ -33,7 +33,7 @@
     <p class="muted empty" id="social-empty" hidden>No social accounts listed.</p>
   </section>
 
-  <section class="panel" id="tab-emergency" role="tabpanel" aria-labelledby="tabbtn-emergency">
+  <section class="panel" id="tab-emergency" role="tabpanel" aria-labelledby="tabbtn-emergency" hidden>
     <h2>Emergency contacts</h2>
     <div class="tiers" id="tiers"></div>
   </section>
@@ -48,7 +48,7 @@
 </section>
 
 <nav class="tabbar" id="tabbar" role="tablist" aria-label="Sections" hidden>
-  <button role="tab" id="tabbtn-contact" aria-controls="tab-contact" aria-selected="false" data-tab="contact" tabindex="-1">
+  <button role="tab" id="tabbtn-contact" aria-controls="tab-contact" aria-selected="true" data-tab="contact">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
     <span>Contact</span>
   </button>
@@ -56,7 +56,7 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>
     <span>Social</span>
   </button>
-  <button role="tab" id="tabbtn-emergency" aria-controls="tab-emergency" aria-selected="true" data-tab="emergency">
+  <button role="tab" id="tabbtn-emergency" aria-controls="tab-emergency" aria-selected="false" data-tab="emergency" tabindex="-1">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17.5v.01"/></svg>
     <span>Emergency</span>
   </button>

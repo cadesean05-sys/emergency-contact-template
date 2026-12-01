@@ -32,6 +32,8 @@ with tap-to-call, Copy buttons and a "Save contact" download.
 3. **Edit `content.json`** with your info (see below).
 4. **Make your lock screen image** with your exact URL (see below).
 
+> **Seeing "This site is private / Sign in with an invited Netlify account"?** That is Netlify's visitor-access protection, not this code. In Netlify open the project → **Project configuration** → **Access & security** (or **Access control**) → **Visitor access** → set protection to **None / Public** → **Save**. Then open the link in a private browser tab to confirm.
+
 ## Editing your info on github.com
 
 1. Open **your** repo on github.com and tap **`content.json`**.
@@ -85,7 +87,7 @@ On iPhone: save it to Photos → **Settings → Wallpaper → Add New Wallpaper 
 
 ## How it works
 
-- The page opens on the **Emergency** tab (`/emergency#contact` opens Contact instead).
+- The page opens on the **Contact** tab (`/emergency#emergency` opens Emergency instead).
 - **Contact:** tap to call or email, **Copy** buttons. **Save contact** lets the visitor
   pick name, phone, email 1, email 2 and photo, then downloads a `.vcf` with only
   those. Emergency contacts are never in the `.vcf`.

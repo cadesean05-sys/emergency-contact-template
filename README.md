@@ -4,7 +4,7 @@ A simple, mobile-first contact card for your phone's lock screen QR code. Someon
 the code and gets your photo, name, phone, email, social links and emergency contacts,
 with tap-to-call, Copy buttons and a "Save contact" download.
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/YOUR-GITHUB-USERNAME/emergency-contact-template)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/cadesean05-sys/emergency-contact-template)
 
 - **All your info lives in one file: `content.json`.** No coding needed.
 - Static HTML/CSS/JS. No build step, no login, no tracking, no third-party scripts.
@@ -102,8 +102,3 @@ On iPhone: save it to Photos → **Settings → Wallpaper → Add New Wallpaper 
 page) · `netlify.toml` (serves `/emergency`, privacy headers, no search indexing) ·
 `tools/` (photo and lock screen scripts)
 
----
-
-**Template maintainer:** after publishing this repo on GitHub, replace
-`YOUR-GITHUB-USERNAME` in the Deploy button link at the top with your GitHub username,
-and turn on **Settings → General → Template repository**.

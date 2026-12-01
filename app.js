@@ -352,7 +352,7 @@
         var lu = clean(json.lastUpdated);
         $('footer').textContent = lu ? 'Last updated ' + prettyDate(lu) : '';
         var start = (location.hash || '').replace('#', '');
-        selectTab(['contact', 'social', 'emergency'].indexOf(start) >= 0 ? start : 'contact');
+        selectTab(['contact', 'social', 'emergency'].indexOf(start) >= 0 ? start : 'emergency');
         $('status').hidden = true; $('main').hidden = false; $('tabbar').hidden = false;
       })
       .catch(function () {

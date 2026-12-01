@@ -85,6 +85,7 @@ On iPhone: save it to Photos → **Settings → Wallpaper → Add New Wallpaper 
 
 ## How it works
 
+- The page opens on the **Emergency** tab (`/emergency#contact` opens Contact instead).
 - **Contact:** tap to call or email, **Copy** buttons. **Save contact** lets the visitor
   pick name, phone, email 1, email 2 and photo, then downloads a `.vcf` with only
   those. Emergency contacts are never in the `.vcf`.

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f7f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f0e" media="(prefers-color-scheme: dark)">
+<title>Contact</title>
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="timer" id="timer" role="timer" aria-live="off" aria-label="Time left on this page">15:00</div>
+</header>
+
+<main id="main" hidden>
+  <section class="panel" id="tab-contact" role="tabpanel" aria-labelledby="tabbtn-contact">
+    <div class="profile">
+      <div class="avatar" id="avatar" aria-hidden="true"></div>
+      <h1 id="person-name"></h1>
+    </div>
+    <ul class="list" id="contact-list"></ul>
+    <button class="btn btn-primary btn-block" id="save-contact" type="button">Save contact</button>
+  </section>
+
+  <section class="panel" id="tab-social" role="tabpanel" aria-labelledby="tabbtn-social" hidden>
+    <h2>Social</h2>
+    <ul class="list" id="social-list"></ul>
+    <p class="muted empty" id="social-empty" hidden>No social accounts listed.</p>
+  </section>
+
+  <section class="panel" id="tab-emergency" role="tabpanel" aria-labelledby="tabbtn-emergency" hidden>
+    <h2>Emergency contacts</h2>
+    <div class="tiers" id="tiers"></div>
+  </section>
+
+  <footer class="footer" id="footer"></footer>
+</main>
+
+<div class="status" id="status" role="status">Loading…</div>
+
+<section class="expired" id="expired" hidden>
+  <p>This page has expired. Scan the code again.</p>
+</section>
+
+<nav class="tabbar" id="tabbar" role="tablist" aria-label="Sections" hidden>
+  <button role="tab" id="tabbtn-contact" aria-controls="tab-contact" aria-selected="true" data-tab="contact">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+    <span>Contact</span>
+  </button>
+  <button role="tab" id="tabbtn-social" aria-controls="tab-social" aria-selected="false" data-tab="social" tabindex="-1">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>
+    <span>Social</span>
+  </button>
+  <button role="tab" id="tabbtn-emergency" aria-controls="tab-emergency" aria-selected="false" data-tab="emergency" tabindex="-1">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17.5v.01"/></svg>
+    <span>Emergency</span>
+  </button>
+</nav>
+
+<dialog class="sheet" id="vcf-sheet" aria-labelledby="sheet-title">
+  <form method="dialog" id="vcf-form">
+    <h2 id="sheet-title">Save contact</h2>
+    <p class="muted">Choose what to include.</p>
+    <fieldset id="vcf-fields"></fieldset>
+    <div class="sheet-actions">
+      <button class="btn" value="cancel" type="submit">Cancel</button>
+      <button class="btn btn-primary" id="vcf-download" value="download" type="submit">Download</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="expired">This page needs JavaScript to show contact details.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "lastUpdated": "2026-12-01",
+
+  "person": {
+    "name": "Alex Sample",
+    "phone": "+15555550100",
+    "phoneDisplay": "555-555-0100",
+    "emails": [
+      "alex@example.com",
+      "alex.work@example.com"
+    ],
+    "photo": "photo.jpg"
+  },
+
+  "social": {
+    "venmo": "@your-handle",
+    "instagram": "@your_handle",
+    "facebook": "your.handle",
+    "tiktok": "@your_handle",
+    "snapchat": "",
+    "cashApp": "$YourHandle"
+  },
+
+  "emergency": {
+    "primary": {
+      "name": "Jordan Sample",
+      "relationship": "Partner",
+      "phone": "555-555-0101"
+    },
+    "alternate": {
+      "name": "Sam Sample",
+      "relationship": "Parent",
+      "phone": "555-555-0102"
+    },
+    "contingency": {
+      "name": "",
+      "relationship": "",
+      "phone": ""
+    }
+  }
+}

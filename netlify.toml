@@ -1,0 +1,53 @@
+# Static site: no build step. Netlify publishes this folder as-is.
+[build]
+  publish = "."
+
+# The QR code points to /emergency. Serve the page there.
+[[redirects]]
+  from = "/emergency"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/emergency/"
+  to = "/index.html"
+  status = 200
+
+# Keep tool and doc files off the live site.
+[[redirects]]
+  from = "/tools/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"
+    X-Content-Type-Options = "nosniff"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+
+[[redirects]]
+  from = "/README.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/TEST-NOTES.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# Always fetch fresh content after you edit it.
+[[headers]]
+  for = "/content.json"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/photo.jpg"
+  [headers.values]
+    Cache-Control = "no-cache"

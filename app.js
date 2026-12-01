@@ -199,7 +199,7 @@
       if (!raw) return;                       // empty handles are hidden
       var href, shown;
       if (/^https?:\/\//i.test(raw)) {        // a full link is used as-is
-        href = raw; shown = raw.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '');
+        href = raw; shown = 'View profile';
       } else {
         var h = raw.replace(/^[@$]+/, '');
         href = item.url(encodeURIComponent(h)); shown = item.prefix + h;
